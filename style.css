@@ -1,0 +1,143 @@
+/* Importando fonte sans-serif com estilo bastão */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #3d0066;
+  color: #fff;
+  min-height: 100vh;
+  padding: 1.5rem;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Fundo com estrelas amarelas */
+.stars {
+  background: url('assets/stars-bg.png') repeat;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  z-index: -1;
+  animation: starsMove 120s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes starsMove {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-600px, -600px); }
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.animated-name {
+  font-size: 2rem;
+  color: #ffe600;
+  animation: fadeInDown 2s ease-out;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #f3d1ff;
+  animation: fadeIn 3s ease-in;
+  margin-top: 0.5rem;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.sobre {
+  text-align: center;
+  max-width: 800px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  background-color: rgba(255,255,255,0.05);
+  border-radius: 8px;
+}
+
+.sobre p {
+  font-size: 1rem;
+  color: #eee;
+}
+
+.stack {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.stack h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  color: #ffe600;
+}
+
+.stack ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.stack li {
+  background-color: #7200b3;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 0 8px #ffe600;
+}
+
+.contato {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-email {
+  background-color: #9c27b0;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  color: #ccc;
+}
